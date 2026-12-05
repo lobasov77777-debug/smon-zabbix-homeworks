@@ -1,0 +1,6 @@
+Nmap scan report for 192.168.91.32
+Host is up (0.00026s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+22/tcp open  ssh
+MAC Address: 08:00:27:1F:E9:CF (Oracle VirtualBox virtual NIC)

@@ -1,0 +1,5 @@
+Nmap scan report for 192.168.91.32
+Host is up (0.00023s latency).
+All 1000 scanned ports on 192.168.91.32 are in ignored states.
+Not shown: 1000 unfiltered tcp ports (reset)
+MAC Address: 08:00:27:1F:E9:CF (Oracle VirtualBox virtual NIC)

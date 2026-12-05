@@ -1,0 +1,5 @@
+Nmap scan report for 192.168.91.32
+Host is up (0.0015s latency).
+Not shown: 999 closed tcp ports (conn-refused)
+PORT   STATE SERVICE
+22/tcp open  ssh
